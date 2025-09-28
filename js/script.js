@@ -37,7 +37,7 @@ const next = document.querySelector(".next");
 const  btn = document.querySelector(".btn");
 
 btn.addEventListener("click", () => {
-    next.style.display = "none";
+    // next.style.display = "none";
     document.classList.add("display-for-laptops");
 })
 
