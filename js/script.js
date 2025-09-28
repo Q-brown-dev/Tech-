@@ -28,6 +28,17 @@ window.addEventListener("scroll", () => {
     header.classList.add("active-for-header");
 })
 
-window.addEventListener("scroll", setTimeout(() => {
-    document.getElementById("header").classList.add("active")
-}, 5000))
+
+
+const display = document.querySelector(".display");
+display.style.display = "none";
+
+const next = document.querySelector(".next");
+const  btn = document.querySelector(".btn");
+
+btn.addEventListener("click", () => {
+    next.style.display = "none";
+    document.classList.add("display-for-laptops");
+})
+
+
