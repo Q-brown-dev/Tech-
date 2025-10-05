@@ -190,6 +190,12 @@ h2 {
   gap: 30px;
 }
 
+.dark .product-card {
+  background-color: black;
+  border: 1px solid #fff;
+  border-radius: 5px;
+  overflow: hidden;
+}
 .product-card {
   background-color: #fff;
   border: 1px solid #ddd;
