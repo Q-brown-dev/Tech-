@@ -18,7 +18,7 @@ light.addEventListener("click", () => {
     let name = "Light  mode"
     document.querySelector(".dropdown-text").textContent = name;
     document.body.style.backgroundColor = "#fff";
-    document.body.classList.add("light")
+    document.body.style.background = "#fff"
 });
 
 // Header 
@@ -30,15 +30,5 @@ window.addEventListener("scroll", () => {
 
 
 
-const display = document.querySelector(".display");
-display.style.display = "none";
-
-const next = document.querySelector(".next");
-const  btn = document.querySelector(".btn");
-
-btn.addEventListener("click", () => {
-    // next.style.display = "none";
-    document.classList.add("display-for-laptops");
-})
 
 
